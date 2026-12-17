@@ -31,3 +31,8 @@ local/DirLocations.ini
 local/config/vufind.bak
 local/config/vufind/*
 !local/config/vufind/README.txt
+
+# Local integration: harvested data, reference and personal files
+/local/harvest/*/
+/doc-vufinda.pdf
+/docs/relatorio/
